@@ -1,0 +1,22 @@
+[
+  [
+    {
+      "id": "Chair",
+      "balance": 0
+    },
+    {
+      "id": "Desk",
+      "balance": 2
+    },
+    {
+      "id": "Stool",
+      "balance": -1
+    }
+  ],
+  [
+    {
+      "id": "Stool",
+      "shortage": 1
+    }
+  ]
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Stool",
+    "listed": 4,
+    "packed": 3
+  },
+  {
+    "id": "Chair",
+    "listed": 4,
+    "packed": 4
+  },
+  {
+    "id": "Desk",
+    "listed": 4,
+    "packed": 6
+  }
+]
