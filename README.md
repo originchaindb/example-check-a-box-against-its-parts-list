@@ -1,6 +1,6 @@
 # Check a box against its parts list
 
-**Furniture assembly** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3106) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#check-a-box-against-its-parts-list)
+**Furniture assembly** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3106)
 
 **Which kit needs an extra leg?** A warehouse finds one box with spare parts and another with missing pieces. Combining the boxes on a report could hide the problem.
 
